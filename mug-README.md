@@ -1,0 +1,9 @@
+# 3:03pm and Hollow: A Mug Files an Urgent Report
+
+[![make.fun · u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
+[![rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/yeshen18260843523-arch/makefun-empty-mug-refill/rank.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
+[![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/yeshen18260843523-arch/makefun-empty-mug-refill/reward.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
+
+Most refill requests are just thirst with punctuation. This one arrives as a small piece of office intelligence: the mug is empty, the kettle is distracted by the teapot, and the 4pm meeting has crept earlier — three facts that together turn a beverage into crisis management. The comedy sits in the mug acting like the only adult in the kitchen, filing a timestamped warning before anyone replies-all in anger.
+
+Running `python3 main.py` prints the single line exactly as written and, when an `/output` directory is present, also leaves it in `/output/entry.txt`. The script guards its own joke: it rejects line breaks, enforces the under-159-character limit, and checks that the 3:03pm opening, the kettle subplot, the moved-up meeting, and the word "Refill" all survive any future edit — because a mug that loses its plot is just crockery.
